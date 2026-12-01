@@ -11,7 +11,7 @@
 
 # Container for all rules. Alpine (busybox) provides echo, split, tr and uname.
 # uname -n inside Apptainer returns the host's node name.
-container: "docker://alpine:3.20"
+container: "docker://bash:5.2"
 
 hello_string = "Hello, world, my name is"
 chunk_len = 6  # number of bytes per file chunk in rule 'split'
